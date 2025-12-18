@@ -1,0 +1,12 @@
+[
+    {
+        "id": "dogongada-main-road",
+        "name": "Dogongada Main Road",
+        "type": "road_network",
+        "totalDistance": 1000,
+        "landmarksOnRoute": [
+            "dogongada-junction-main",
+            "dogongada-stop-1"
+        ]
+    }
+]

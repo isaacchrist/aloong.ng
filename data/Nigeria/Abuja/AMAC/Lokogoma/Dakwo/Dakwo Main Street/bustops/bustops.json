@@ -1,0 +1,20 @@
+[
+    {
+        "id": "dakwo-stop-1",
+        "name": "Dakwo Plaza Stop",
+        "coordinates": {
+            "latitude": 8.9860,
+            "longitude": 7.4460
+        },
+        "type": "bustop",
+        "roadLengthConnected": 400,
+        "relativeLandmarks": [
+            {
+                "landmarkId": "dakwo-junction-main",
+                "distance": 200,
+                "direction": "east"
+            }
+        ],
+        "verified": true
+    }
+]

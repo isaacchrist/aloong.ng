@@ -1,0 +1,16 @@
+[
+    {
+        "id": "dakwo-junction-main",
+        "name": "Dakwo District Junction",
+        "coordinates": {
+            "latitude": 8.9850,
+            "longitude": 7.4450
+        },
+        "type": "junction",
+        "connectedRoadNetworks": [
+            "dakwo-main-road",
+            "sunnyvale-link"
+        ],
+        "verified": true
+    }
+]

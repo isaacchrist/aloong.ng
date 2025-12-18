@@ -1,0 +1,16 @@
+[
+    {
+        "id": "sunnyvale-gate-junction",
+        "name": "Sunnyvale Estate Gate Junction",
+        "coordinates": {
+            "latitude": 8.9830,
+            "longitude": 7.4530
+        },
+        "type": "junction",
+        "connectedRoadNetworks": [
+            "sunnyvale-main-road",
+            "lok-expressway-link"
+        ],
+        "verified": true
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": "dogongada-junction-main",
+        "name": "Dogongada Main Junction",
+        "coordinates": {
+            "latitude": 8.9900,
+            "longitude": 7.4400
+        },
+        "type": "junction",
+        "connectedRoadNetworks": [
+            "dogongada-main-road",
+            "lok-expressway-link-2"
+        ],
+        "verified": true
+    }
+]

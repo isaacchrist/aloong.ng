@@ -1,0 +1,12 @@
+[
+    {
+        "id": "dakwo-main-road",
+        "name": "Dakwo Main Road",
+        "type": "road_network",
+        "totalDistance": 1200,
+        "landmarksOnRoute": [
+            "dakwo-junction-main",
+            "dakwo-stop-1"
+        ]
+    }
+]

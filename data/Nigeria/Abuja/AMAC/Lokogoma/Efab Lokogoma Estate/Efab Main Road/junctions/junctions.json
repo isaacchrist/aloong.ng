@@ -1,0 +1,16 @@
+[
+    {
+        "id": "lok-efab-gate-junction",
+        "name": "Efab Lokogoma Estate Main Gate Junction",
+        "coordinates": {
+            "latitude": 8.9750,
+            "longitude": 7.4600
+        },
+        "type": "junction",
+        "connectedRoadNetworks": [
+            "lok-efab-road-1",
+            "lok-expressway-link"
+        ],
+        "verified": true
+    }
+]

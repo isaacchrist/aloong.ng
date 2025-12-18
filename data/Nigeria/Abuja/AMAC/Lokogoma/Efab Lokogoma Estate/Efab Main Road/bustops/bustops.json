@@ -1,0 +1,20 @@
+[
+    {
+        "id": "lok-efab-stop-1",
+        "name": "Efab Block A Stop",
+        "coordinates": {
+            "latitude": 8.9745,
+            "longitude": 7.4605
+        },
+        "type": "bustop",
+        "roadLengthConnected": 500,
+        "relativeLandmarks": [
+            {
+                "landmarkId": "lok-efab-gate-junction",
+                "distance": 150,
+                "direction": "north"
+            }
+        ],
+        "verified": true
+    }
+]

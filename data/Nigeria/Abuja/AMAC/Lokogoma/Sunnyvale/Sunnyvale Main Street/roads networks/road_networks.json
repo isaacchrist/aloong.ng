@@ -1,0 +1,12 @@
+[
+    {
+        "id": "sunnyvale-main-road",
+        "name": "Sunnyvale Main Road",
+        "type": "road_network",
+        "totalDistance": 1500,
+        "landmarksOnRoute": [
+            "sunnyvale-gate-junction",
+            "sunnyvale-gate-stop"
+        ]
+    }
+]

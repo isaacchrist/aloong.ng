@@ -1,0 +1,12 @@
+[
+    {
+        "id": "lok-efab-road-1",
+        "name": "Efab Main Avenue",
+        "type": "road_network",
+        "totalDistance": 1200,
+        "landmarksOnRoute": [
+            "lok-efab-gate-junction",
+            "lok-efab-stop-1"
+        ]
+    }
+]
